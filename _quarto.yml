@@ -16,8 +16,8 @@ project:
 website:
   title: "Terra Beyond"
   description: "A rules-light sci-fi roleplaying anthology across three cosmic ages"
-  site-url: "https://zeruhur.github.io/terra_beyond/"
-  repo-url: "https://github.com/zeruhur/terra_beyond"
+  site-url: "https://loreseed.zotiquestgames.com/terra_beyond/"
+  repo-url: "https://github.com/loreseed-workshop/terra_beyond"
   repo-actions: [issue]
 
   image: assets/social/terra.jpg
@@ -47,7 +47,7 @@ website:
         href: docs/about.html
     right:
       - icon: github
-        href: https://github.com/zeruhur/terra_beyond
+        href: https://github.com/loreseed-workshop/terra_beyond
 
   favicon: docs/assets/icon.svg
 
